@@ -1,0 +1,45 @@
+/* Page container (optional wrapper if you add one later) */
+.users-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Add User button */
+.add-user-btn {
+  background-color: #198754; /* Bootstrap green */
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.add-user-btn:hover {
+  background-color: #157347;
+}
+
+/* Success message banner */
+.success-banner {
+  background-color: #d1e7dd;
+  color: #0f5132;
+  border: 1px solid #badbcc;
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  animation: fadeIn 0.4s ease-in;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

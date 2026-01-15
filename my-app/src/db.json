@@ -1,0 +1,51 @@
+{
+  "users": [
+    {
+      "id": "3c53",
+      "name": "Johnn",
+      "email": "test22@gmail.com",
+      "age": 67,
+      "role": "User",
+      "address": {
+        "city": "tttt",
+        "pincode": "12344"
+      },
+      "skills": [
+        "React"
+      ],
+      "isActive": true
+    },
+    {
+      "id": "72dc",
+      "name": "priya",
+      "email": "priya@gmail.com",
+      "age": 24,
+      "role": "User",
+      "address": {
+        "city": "chennai",
+        "pincode": "1234567"
+      },
+      "skills": [
+        "React",
+        "Angular"
+      ],
+      "isActive": true
+    },
+    {
+      "id": "a068",
+      "name": "pinky",
+      "email": "pin@gmail.com",
+      "age": 34,
+      "role": "User",
+      "address": {
+        "city": "Amer",
+        "pincode": "123456"
+      },
+      "skills": [
+        "React",
+        "Angular"
+      ],
+      "isActive": true
+    }
+  ]
+}
